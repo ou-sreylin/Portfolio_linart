@@ -7,7 +7,7 @@
     "email": "sreylinou6@gmail.com",
     "phone": "+855 71 496 1269",
     "location": "Siem Reap, Cambodia",
-    "github": "https://github.com/sreylinou6-sudo",
+    "github": "https://github.com/ou-sreylin",
     "portfolio": "https://portfolio-linart.vercel.app/"
   },
   "skills": [
@@ -51,7 +51,7 @@
       "description_kh": "គេហទំព័រទេសចរណ៍ឆ្លាតវៃជាមួយផ្ទាំងគ្រប់គ្រង Admin គាំទ្រភាសាខ្មែរ/អង់គ្លេស ស្វែងរកទីតាំង និង Dark/Light Mode។",
       "tech": ["React.js", "CSS", "Vercel"],
       "demo": "https://smart-tourism-rho.vercel.app/",
-      "github": "https://github.com/sreylinou6-sudo/Smart_Tourism_Website.git"
+      "github": "https://github.com/ou-sreylin/Smart_Tourism_Website.git"
     },
     {
       "title": "Cyber Cafe Management & POS",
@@ -63,7 +63,7 @@
       "description_kh": "ប្រព័ន្ធគ្រប់គ្រងហាងអ៊ីនធឺណិត និងការកុម្ម៉ង់អាហារ៖ ផ្ទាំង Admin, POS និងអេក្រង់កុម្ម៉ង់សម្រាប់អតិថិជន។",
       "tech": ["Laravel", "React.js", "MySQL"],
       "demo": "",
-      "github": "https://github.com/sreylinou6-sudo"
+      "github": "https://github.com/ou-sreylin/Cyber_Cafe_Management.git"
     },
     {
       "title": "Clothing Store E-Commerce",
@@ -75,7 +75,7 @@
       "description_kh": "ហាងលក់សម្លៀកបំពាក់អនឡាញពេញលេញ មានគណនីអ្នកប្រើប្រាស់ កន្ត្រកទំនិញ និងផ្ទាំងគ្រប់គ្រងផលិតផល។",
       "tech": ["React.js", "Node.js", "Express", "MongoDB"],
       "demo": "",
-      "github": "https://github.com/sreylinou6-sudo"
+      "github": "https://github.com/ou-sreylin/Clothing_Store_E-Commerce.git"
     },
     {
       "title": "Task API & Task App",
@@ -87,7 +87,7 @@
       "description_kh": "ប្រព័ន្ធគ្រប់គ្រងកិច្ចការប្រចាំថ្ងៃ ជាមួយ RESTful API សម្រាប់គ្រប់គ្រងទិន្នន័យអ្នកប្រើប្រាស់។",
       "tech": ["Node.js", "Spring Boot", "REST API"],
       "demo": "",
-      "github": "https://github.com/sreylinou6-sudo"
+      "github": "https://github.com/ou-sreylin/Task_API.git"
     },
     {
       "title": "Coffee & Restaurant Ordering",
@@ -99,7 +99,7 @@
       "description_kh": "ប្រព័ន្ធកុម្ម៉ង់កាហ្វេ និងអាហារ ជាមួយការជូនដំណឹងដោយស្វ័យប្រវត្តិតាមរយៈ Telegram Bot។",
       "tech": ["PHP", "Laravel", "MySQL", "Telegram API"],
       "demo": "",
-      "github": "https://github.com/sreylinou6-sudo"
+      "github": "https://github.com/ou-sreylin/Coffee_Restaurant_Ordering.git"
     },
     {
       "title": "Attendance & School CMS",
@@ -111,7 +111,7 @@
       "description_kh": "ប្រព័ន្ធគ្រប់គ្រងវត្តមានសិស្ស និងគ្រូ បូករួមជាមួយប្រព័ន្ធគ្រប់គ្រងមាតិកា (ស្ថាបត្យកម្ម MVC)។",
       "tech": ["PHP MVC", "MySQL", "Bootstrap 5"],
       "demo": "",
-      "github": "https://github.com/sreylinou6-sudo"
+      "github": "https://github.com/ou-sreylin/Attendance_School_CMS.git"
     },
     {
       "title": "Personal Portfolio",
@@ -123,7 +123,7 @@
       "description_kh": "គេហទំព័រផតហ្វូលីយ៉ូឆ្លើយតបគ្រប់ឧបករណ៍ មាន Dark/Light Mode និងគាំទ្រភាសាខ្មែរ/អង់គ្លេស។",
       "tech": ["HTML", "CSS", "JavaScript"],
       "demo": "https://portfolio-linart.vercel.app/",
-      "github": "https://github.com/sreylinou6-sudo/Portfolio_linart.git"
+      "github": "https://github.com/ou-sreylin/Portfolio_linart.git"
     },
     {
       "title": "Note App with Android Studio + API",
@@ -135,7 +135,7 @@
       "description_kh": "កម្មវិធីកត់ចំណាំលើទូរស័ព្ទ បង្កើតដោយ Android Studio ភ្ជាប់ជាមួយ Backend API។",
       "tech": ["Java", "XML", "PHP"],
       "demo": "",
-      "github": "https://github.com/sreylinou6-sudo/NoteApp_Android.git"
+      "github": "https://github.com/ou-sreylin/NoteApp_Android.git"
     }
   ]
 }
